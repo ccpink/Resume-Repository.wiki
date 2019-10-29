@@ -1,4 +1,4 @@
-Welcome to the Resume-Repository wiki!
+Welcome to my Resume Repository.
 
 I have currently four categories of work
 
